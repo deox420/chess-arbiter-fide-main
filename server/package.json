@@ -1,0 +1,38 @@
+{
+  "name": "chessarbiter-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ChessArbiter backend — Express + SQLite API for FIDE-compliant tournament management.",
+  "author": "deox420",
+  "license": "MIT",
+  "homepage": "https://github.com/deox420/chess-arbiter-fide-main#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deox420/chess-arbiter-fide-main.git",
+    "directory": "server"
+  },
+  "bugs": {
+    "url": "https://github.com/deox420/chess-arbiter-fide-main/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "multer": "^1.4.5-lts.1",
+    "pdfkit": "^0.15.0",
+    "sharp": "^0.34.5",
+    "uuid": "^11.0.3",
+    "zod": "^3.23.8"
+  }
+}

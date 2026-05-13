@@ -1,0 +1,77 @@
+/* ChessArbiter design tokens. Single source of truth for colours, type, and
+   radii. Tailwind reads these via CSS variable references in
+   tailwind.config.js. Dark mode is opt-in via the `.dark` class on <html>. */
+
+:root {
+  /* warm-neutral background, deep sage primary */
+  --bg:           #fbfaf6;
+  --surface:      #ffffff;
+  --surface-2:    #f4f1ea;
+  --text:         #1f1d18;
+  --text-muted:   #6b665b;
+  --text-faint:   #98927e;
+  --border:       #e5e0d5;
+  --border-strong:#cec7b6;
+
+  --primary:      #3f6b5b;
+  --primary-fg:   #ffffff;
+  --primary-soft: #dbe6df;
+  --primary-hover:#345a4d;
+
+  --success:      #5b8a72;
+  --success-soft: #e1ede4;
+  --warning:      #b88a3a;
+  --warning-soft: #f3e8cd;
+  --danger:       #a85e4a;
+  --danger-soft:  #f1dad1;
+  --info:         #4a6b85;
+  --info-soft:    #dde6ee;
+
+  --gold-soft:    #c9a55c;
+  --silver-soft:  #a9aab0;
+  --bronze-soft:  #b08562;
+
+  --focus-ring:   #3f6b5b;
+  --shadow-sm:    0 1px 2px rgba(31, 29, 24, 0.06);
+
+  --radius-sm:    6px;
+  --radius:       8px;
+  --radius-lg:    12px;
+  --radius-xl:    16px;
+}
+
+.dark {
+  --bg:           #1a1814;
+  --surface:      #23201a;
+  --surface-2:    #2c2820;
+  --text:         #f0ece2;
+  --text-muted:   #b3ad9c;
+  --text-faint:   #807a6b;
+  --border:       #3a3527;
+  --border-strong:#4a4434;
+
+  --primary:      #7fa994;
+  --primary-fg:   #16221d;
+  --primary-soft: #2d3b34;
+  --primary-hover:#94baa6;
+
+  --success:      #8bb89c;
+  --success-soft: #2a3b33;
+  --warning:      #d4b072;
+  --warning-soft: #3c321e;
+  --danger:       #d4866d;
+  --danger-soft:  #3a261d;
+  --info:         #8aa6c0;
+  --info-soft:    #2b3641;
+
+  --gold-soft:    #d4b06b;
+  --silver-soft:  #b5b6bc;
+  --bronze-soft:  #bf9577;
+
+  --focus-ring:   #94baa6;
+  --shadow-sm:    0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}

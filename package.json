@@ -1,0 +1,45 @@
+{
+  "name": "chess-arbiter-fide",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "FIDE-compliant chess tournament management for clubs and arbiters — frontend (Vite + React).",
+  "author": "deox420",
+  "license": "MIT",
+  "homepage": "https://github.com/deox420/chess-arbiter-fide-main#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deox420/chess-arbiter-fide-main.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deox420/chess-arbiter-fide-main/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.27.0",
+    "react-hook-form": "^7.53.0",
+    "zod": "^3.23.8",
+    "@hookform/resolvers": "^3.9.0",
+    "framer-motion": "^11.11.9",
+    "recharts": "^2.13.0",
+    "lucide-react": "^0.451.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "vite": "^5.4.9"
+  }
+}
